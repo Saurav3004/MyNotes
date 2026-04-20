@@ -124,7 +124,7 @@ src/
 Create a `.env.local` file in the root:
 
 ```
-MONGODB_URI=your_mongodb_connection_string
+MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
@@ -154,7 +154,7 @@ npm install
 Create `.env.local` and add:
 
 ```
-MONGODB_URI=your_mongodb_uri
+MONGO_URI=your_mongodb_uri
 JWT_SECRET=your_secret
 ```
 
